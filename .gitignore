@@ -1,0 +1,78 @@
+# --- Python cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+venv/
+env/
+.venv/
+ENV/
+.ENV/
+
+# --- Distribution / Packaging ---
+build/
+dist/
+eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- PyInstaller ---
+# Usually contains generated executable files
+*.spec
+
+# --- Unit test / Coverage ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+
+# --- dotenv / secrets ---
+.env
+.env.*
+*.env
+*.ini
+*.cfg
+secrets.json
+
+# --- Logs ---
+*.log
+
+# --- Django / Flask ---
+*.sqlite3
+instance/
+*.db
+*.pid
+
+# Flask session files
+*.session
+
+# --- MyPy / Pyre / Type checking ---
+.mypy_cache/
+.pyre/
+.dmypy.json
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS generated ---
+.DS_Store
+Thumbs.db
+
+# --- Dataset ---
+*.gz
