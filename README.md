@@ -153,7 +153,7 @@ Tunable parameters in `config.py`:
 ## Example Questions
 
 ```
-How many researchers from US Universities are working on Agriculture and have an h_index above 10?
+How many researchers from US Universities are working on Agriculture?
 Find researchers studying cardiology in Chinese universities
 Find authors similar to Wei Wu and what they research
 ```
