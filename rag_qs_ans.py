@@ -36,9 +36,12 @@ if __name__ == "__main__":
             print("\n" + "=" * 60)
     else:
         questions = [
-            "How many researchers from US Universities are working on Agriculture ?",
-            "Find researchers studying cardiology in Chinese universities",
-            "Find authors similar to Wei Wu and what they research",
+            # "Find researchers studying agriculture in Chinese universities",
+            # "Find cardiac surgeons at American hospitals",
+            # "Find oncologists at German hospitals",
+            "Who studies liver disease in Japan?",
+            # "Which institutions have the most diverse research topics?",
+            # "Find authors similar to Wei Wu and what they research",
         ]
 
         for q in questions:
